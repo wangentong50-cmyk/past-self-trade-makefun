@@ -14,3 +14,4 @@ chmodSync("/output/entry.txt", 0o644);
 console.log(`Wrote ${LINE.length} chars to /output/entry.txt`);
 console.log(LINE);
 // Entry written: one line, UTF-8, one warning to a past self before one trade.
+// Revision: header wording reviewed once more before submission; entry text unchanged.
